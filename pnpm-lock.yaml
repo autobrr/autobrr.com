@@ -194,14 +194,14 @@ importers:
         specifier: ^2.1.1
         version: 2.1.1
       docusaurus-plugin-copy-page-button:
-        specifier: ^0.8.5
-        version: 0.8.5(@docusaurus/core@3.10.2(@docusaurus/faster@3.10.2(@docusaurus/types@3.10.2(@swc/core@1.15.43)(acorn@8.18.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)))(@mdx-js/react@3.1.1(@types/react@19.3.0)(react@19.3.1))(@rspack/core@1.7.12)(@swc/core@1.15.43)(acorn@8.18.0)(csso@5.0.5)(debug@4.4.3(supports-color@8.1.1))(lightningcss@1.32.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(typescript@5.4.5))(react@19.3.1)
+        specifier: ^0.8.7
+        version: 0.8.7(@docusaurus/core@3.10.2(@docusaurus/faster@3.10.2(@docusaurus/types@3.10.2(@swc/core@1.15.43)(acorn@8.18.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)))(@mdx-js/react@3.1.1(@types/react@19.3.0)(react@19.3.1))(@rspack/core@1.7.12)(@swc/core@1.15.43)(acorn@8.18.0)(csso@5.0.5)(debug@4.4.3(supports-color@8.1.1))(lightningcss@1.32.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(typescript@5.4.5))(react@19.3.1)
       docusaurus-plugin-image-zoom:
         specifier: ^3.0.1
         version: 3.0.1(@docusaurus/theme-classic@3.10.2(@docusaurus/faster@3.10.2(@docusaurus/types@3.10.2(@swc/core@1.15.43)(acorn@8.18.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)))(@rspack/core@1.7.12)(@swc/core@1.15.43)(@swc/html@1.15.43)(@types/react@19.3.0)(acorn@8.18.0)(clean-css@5.3.3)(cssnano@6.1.2(postcss@8.5.17))(csso@5.0.5)(debug@4.4.3(supports-color@8.1.1))(html-minifier-terser@7.2.0)(lightningcss@1.32.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(typescript@5.4.5))
       docusaurus-plugin-llms:
-        specifier: ^0.6.1
-        version: 0.6.1(@docusaurus/core@3.10.2(@docusaurus/faster@3.10.2(@docusaurus/types@3.10.2(@swc/core@1.15.43)(acorn@8.18.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)))(@mdx-js/react@3.1.1(@types/react@19.3.0)(react@19.3.1))(@rspack/core@1.7.12)(@swc/core@1.15.43)(acorn@8.18.0)(csso@5.0.5)(debug@4.4.3(supports-color@8.1.1))(lightningcss@1.32.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(typescript@5.4.5))
+        specifier: ^0.6.2
+        version: 0.6.2(@docusaurus/core@3.10.2(@docusaurus/faster@3.10.2(@docusaurus/types@3.10.2(@swc/core@1.15.43)(acorn@8.18.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)))(@mdx-js/react@3.1.1(@types/react@19.3.0)(react@19.3.1))(@rspack/core@1.7.12)(@swc/core@1.15.43)(acorn@8.18.0)(csso@5.0.5)(debug@4.4.3(supports-color@8.1.1))(lightningcss@1.32.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(typescript@5.4.5))
       prism-react-renderer:
         specifier: ^2.4.1
         version: 2.4.1(react@19.3.1)
@@ -3209,8 +3209,8 @@ packages:
     resolution: {integrity: sha512-l4gcSouhcgIKRvyy99RNVOgxXiicE+2jZoNmaNmZ6JXiGajBOJAesk1OBlJuM5k2c+eudGdLxDqXuPCKIj6kpw==}
     engines: {node: '>=6'}
 
-  docusaurus-plugin-copy-page-button@0.8.5:
-    resolution: {integrity: sha512-2/rvjwGprqh4gWYpcJt5PFh9j4sKskMZOt9GEwVau7KLZdIgHW15w3UghWKhhFvIvk+NMblzWTKSf3ZN/QEelg==}
+  docusaurus-plugin-copy-page-button@0.8.7:
+    resolution: {integrity: sha512-Pwr25wiYQNAKOfVjkPNyICaJjow0GZBCTfXDpknU6sbpUO4uyHe0YaM3SykBh3KGWqzfVrWvlJz876x6Ho8X7w==}
     engines: {node: '>=18.0'}
     peerDependencies:
       '@docusaurus/core': ^3.0.0
@@ -3221,8 +3221,8 @@ packages:
     peerDependencies:
       '@docusaurus/theme-classic': '>=3.0.0'
 
-  docusaurus-plugin-llms@0.6.1:
-    resolution: {integrity: sha512-elqTn7httrRG20g1mfzTtWZjLVpXMNKO2IS9R84dxiIp7QjAcDuubLp6/bvpe3umHdPnEXHJKhNOpTY+wnQa1Q==}
+  docusaurus-plugin-llms@0.6.2:
+    resolution: {integrity: sha512-Qf0Hq96chaOQ+vq8w115xrRb2bfqPQO0j3YJGpvXFNeqjvd1nDAT8lZAsSEpOXfDUhi4UFqaQ1oCkb9e6p0Law==}
     engines: {node: '>=18.0'}
     peerDependencies:
       '@docusaurus/core': ^3.0.0
@@ -10408,7 +10408,7 @@ snapshots:
     dependencies:
       '@leichtgewicht/ip-codec': 2.0.5
 
-  docusaurus-plugin-copy-page-button@0.8.5(@docusaurus/core@3.10.2(@docusaurus/faster@3.10.2(@docusaurus/types@3.10.2(@swc/core@1.15.43)(acorn@8.18.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)))(@mdx-js/react@3.1.1(@types/react@19.3.0)(react@19.3.1))(@rspack/core@1.7.12)(@swc/core@1.15.43)(acorn@8.18.0)(csso@5.0.5)(debug@4.4.3(supports-color@8.1.1))(lightningcss@1.32.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(typescript@5.4.5))(react@19.3.1):
+  docusaurus-plugin-copy-page-button@0.8.7(@docusaurus/core@3.10.2(@docusaurus/faster@3.10.2(@docusaurus/types@3.10.2(@swc/core@1.15.43)(acorn@8.18.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)))(@mdx-js/react@3.1.1(@types/react@19.3.0)(react@19.3.1))(@rspack/core@1.7.12)(@swc/core@1.15.43)(acorn@8.18.0)(csso@5.0.5)(debug@4.4.3(supports-color@8.1.1))(lightningcss@1.32.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(typescript@5.4.5))(react@19.3.1):
     dependencies:
       '@docusaurus/core': 3.10.2(@docusaurus/faster@3.10.2(@docusaurus/types@3.10.2(@swc/core@1.15.43)(acorn@8.18.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)))(@mdx-js/react@3.1.1(@types/react@19.3.0)(react@19.3.1))(@rspack/core@1.7.12)(@swc/core@1.15.43)(acorn@8.18.0)(csso@5.0.5)(debug@4.4.3(supports-color@8.1.1))(lightningcss@1.32.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(typescript@5.4.5)
       react: 19.3.1
@@ -10419,7 +10419,7 @@ snapshots:
       medium-zoom: 1.1.0
       validate-peer-dependencies: 2.2.0
 
-  docusaurus-plugin-llms@0.6.1(@docusaurus/core@3.10.2(@docusaurus/faster@3.10.2(@docusaurus/types@3.10.2(@swc/core@1.15.43)(acorn@8.18.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)))(@mdx-js/react@3.1.1(@types/react@19.3.0)(react@19.3.1))(@rspack/core@1.7.12)(@swc/core@1.15.43)(acorn@8.18.0)(csso@5.0.5)(debug@4.4.3(supports-color@8.1.1))(lightningcss@1.32.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(typescript@5.4.5)):
+  docusaurus-plugin-llms@0.6.2(@docusaurus/core@3.10.2(@docusaurus/faster@3.10.2(@docusaurus/types@3.10.2(@swc/core@1.15.43)(acorn@8.18.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)))(@mdx-js/react@3.1.1(@types/react@19.3.0)(react@19.3.1))(@rspack/core@1.7.12)(@swc/core@1.15.43)(acorn@8.18.0)(csso@5.0.5)(debug@4.4.3(supports-color@8.1.1))(lightningcss@1.32.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(typescript@5.4.5)):
     dependencies:
       '@docusaurus/core': 3.10.2(@docusaurus/faster@3.10.2(@docusaurus/types@3.10.2(@swc/core@1.15.43)(acorn@8.18.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)))(@mdx-js/react@3.1.1(@types/react@19.3.0)(react@19.3.1))(@rspack/core@1.7.12)(@swc/core@1.15.43)(acorn@8.18.0)(csso@5.0.5)(debug@4.4.3(supports-color@8.1.1))(lightningcss@1.32.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(typescript@5.4.5)
       gray-matter: 4.0.3
