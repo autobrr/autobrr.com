@@ -8,6 +8,11 @@ updates:
       time: "07:00"
     groups:
       github:
+        applies-to: version-updates
+        patterns:
+          - "*"
+      github-security:
+        applies-to: security-updates
         patterns:
           - "*"
 
@@ -17,5 +22,10 @@ updates:
       interval: monthly
     groups:
       npm:
+        applies-to: version-updates
+        patterns:
+          - "*"
+      npm-security:
+        applies-to: security-updates
         patterns:
           - "*"
